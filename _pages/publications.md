@@ -15,7 +15,7 @@ sortby: "Y"
 			<span id="binit-text">Publications ordered by year. Click this button to change. </span>
 				<div class = "btn-group btn-group-sm btnlink">
 					<a class="btn btn-sm" role="button" id="bsort-toggle">
-					   <span class="fas fa-sort"></span>	
+					   <span class="fa-solid fa-sort"></span>	
 					   <span id="bsort-span">Sort by type</span>
 					</a>
 				</div>
@@ -27,14 +27,6 @@ sortby: "Y"
 <div class="publications" id="div-by-year">
 	{%- for y in page.years %}
 	<div id={{y}}>
-	  <!-- <h2 class="year">{{y}}
-				<span class="fake-icon">
-					<a>
-						<i id="bsec-toggle-{{y}}" onclick="closeyeardiv({{y}})" style="color:var(--global-divider-color)" class="fas fa-angle-down">
-						</i>
-					</a>
-				</span>
-		</h2> -->
 		<div id="papers-{{y}}">
 			{% bibliography -f papers -q @*[year={{y}}]* %}
 		</div>
@@ -75,4 +67,3 @@ sortby: "Y"
 									{%- endif -%}
 		{%- endfor -%}
 </div>	
-
