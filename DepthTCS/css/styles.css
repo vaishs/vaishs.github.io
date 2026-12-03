@@ -11054,5 +11054,5 @@ html {
 }
 
 .copyright {
-  background-color: #1a252f;
+  background-color: rgba(var(--bs-secondary-rgb), 1);
 }
